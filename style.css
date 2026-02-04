@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.clockHolder {
+    width: 360px;
+    padding: 30px 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    transition: transform 0.4s ease;
+}
+
+.clockHolder:hover {
+    transform: translateY(-6px);
+}
+
+/* Icons */
+.timeOptions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.timeOptions i {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.timeOptions i:hover,
+.timeOptions i.active {
+    color: #00eaff;
+    transform: scale(1.15);
+}
+
+/* Time display */
+.mainDiv {
+    text-align: center;
+}
+
+#clock {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+#date {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    letter-spacing: 0.5px;
+}
